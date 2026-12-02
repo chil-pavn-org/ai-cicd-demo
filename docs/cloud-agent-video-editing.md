@@ -40,10 +40,36 @@ Do **not** commit large `.mp4` files unless the user explicitly wants them in gi
 | Element | Default |
 |---------|---------|
 | Size | 1080×1920, 30 fps |
-| Duration | 30 s |
-| Hook | Text + strongest visual in first 1–3 s |
-| Captions | Burned-in; short lines; readable with sound off |
-| Posting tip | Swap in-platform **trending audio** before publish |
+| Duration | **15 s** for mood/vibe (higher completion); **20–30 s** for story arcs |
+| Cuts | **1.1–2.0 s** for gripping travel; avoid 2.5 s+ on every still |
+| Hook | Strongest frame in **&lt;1.5 s** + payoff text by **~3 s** (Meta measures 3s view rate) |
+| Captions | Fewer lines on fast cuts; big hook type; end with follow/save CTA |
+| Audio | **Export a silent MP4** and add **trending audio inside Instagram** (algorithm boost) |
+
+### Trending / high-use travel audio (pick in Reels → Audio)
+
+Use the **SILENT** export, then search these in IG (counts are public Reels usage, late 2025–2026 charts):
+
+| Track | Artist | Vibe | Fit for sky / “getting lost” |
+|-------|--------|------|------------------------------|
+| **Outro** | M83 | Epic cinematic | Horizon pans, sunset openers |
+| **Walking On a Dream** | Empire of the Sun | Upbeat, iconic | Fast landscape montages |
+| **The Night We Met** | Lord Huron | Nostalgic, emotional | Mist, mountains, reflective |
+| **Sweet Heat Lightning** | Gregory Alan Isakov | Warm, earthy | Golden hour + hills |
+| **Experience** | Ludovico Einaudi | Slow piano swell | **Only** if you want slow/cinematic (avoid if it feels sleepy) |
+| **Wait a Minute!** | WILLOW | Punchy, viral | Short 15s cut-heavy edits |
+| **Dracula** / **The Less I Know the Better** | Tame Impala | Cool, groove | Urban/sunset contrast shots |
+| **In This Shirt** | The Irrepressibles | Emotional build | “Where do you disappear” narrative |
+| **November Rain** | Guns N' Roses | Big cinematic | Dramatic cloud / peak reveals |
+
+**Posting workflow:** Create reel → Upload **`…-SILENT.mp4`** → Audio → search track → align first beat to first cut (trim in editor).
+
+### What performs (short-form research, 2025–2026)
+
+- **Completion rate** matters more than length; 15 s often beats 30 s for pure vibe reels.
+- **Visual change every ~2–4 s** on Reels (faster reads as TikTok-native; slower feels monotone).
+- **Rewatches:** open on the best frame (sunset / peak), end with a question CTA.
+- **Saves:** “list” energy — locations, mood, or “save for your trip” line on the last frame.
 
 ## Scripts in this repo
 

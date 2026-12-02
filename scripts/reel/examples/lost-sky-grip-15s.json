@@ -1,0 +1,22 @@
+{
+  "duration": 15,
+  "clips": [
+    {"file": "06.jpg", "dur": 1.1, "motion": "punch_in"},
+    {"file": "00.jpg", "dur": 1.4, "motion": "punch_in"},
+    {"file": "02.jpg", "dur": 1.6, "motion": "pan_lr_fast"},
+    {"file": "10.jpg", "dur": 1.8, "motion": "punch_in"},
+    {"file": "05.jpg", "dur": 2.0, "motion": "pan_rl_fast"},
+    {"file": "08.jpg", "dur": 2.0, "motion": "pan_lr_fast"},
+    {"file": "01.jpg", "dur": 2.1, "motion": "punch_in"},
+    {"file": "07.jpg", "dur": 3.0, "motion": "flash_out"}
+  ],
+  "captions": [
+    [0.0, 1.4, "where do you\nkeep vanishing"],
+    [1.4, 3.2, "same sky"],
+    [3.2, 5.0, "different world"],
+    [5.0, 7.2, "no map"],
+    [7.2, 9.2, "just this"],
+    [9.2, 11.5, "tell me where"],
+    [11.5, 15.0, "follow if\nyou'd get lost too"]
+  ]
+}
