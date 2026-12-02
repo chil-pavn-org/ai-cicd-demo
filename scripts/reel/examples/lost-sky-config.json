@@ -1,0 +1,28 @@
+{
+  "clips": [
+    {"file": "00.jpg", "dur": 2.5, "motion": "push_in", "sky_bias": 0.02},
+    {"file": "08.jpg", "dur": 2.5, "motion": "pan_lr", "sky_bias": 0.05},
+    {"file": "10.jpg", "dur": 2.5, "motion": "pan_rl", "sky_bias": 0.04},
+    {"file": "02.jpg", "dur": 2.5, "motion": "pan_lr", "sky_bias": 0.03},
+    {"file": "09.jpg", "dur": 2.5, "motion": "pan_rl", "sky_bias": 0.06},
+    {"file": "03.jpg", "dur": 2.5, "motion": "pan_lr", "sky_bias": 0.05},
+    {"file": "05.jpg", "dur": 2.5, "motion": "pan_rl", "sky_bias": 0.04},
+    {"file": "06.jpg", "dur": 2.5, "motion": "pan_lr", "sky_bias": 0.08},
+    {"file": "01.jpg", "dur": 2.5, "motion": "pan_rl", "sky_bias": 0.10},
+    {"file": "11.jpg", "dur": 2.5, "motion": "pan_lr", "sky_bias": 0.05},
+    {"file": "07.jpg", "dur": 2.5, "motion": "pan_rl", "sky_bias": 0.12},
+    {"file": "08.jpg", "dur": 2.5, "motion": "pan_lr", "sky_bias": 0.03}
+  ],
+  "captions": [
+    [0.0, 3.0, "where do you\nkeep getting lost"],
+    [3.0, 6.0, "in this sky"],
+    [6.0, 9.0, "in these clouds"],
+    [9.0, 12.0, "in blue\nthat won't end"],
+    [12.0, 15.0, "in mist\nbetween peaks"],
+    [15.0, 18.0, "in hills\nthat pull you in"],
+    [18.0, 21.0, "in light\nbefore dark"],
+    [21.0, 24.0, "in salt\non the wind"],
+    [24.0, 27.0, "in golden\nhorizons"],
+    [27.0, 30.0, "tell me\nwhere you disappear"]
+  ]
+}
