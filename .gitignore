@@ -1,3 +1,5 @@
 node_modules/*
 Dynakube (1).yaml
 Fluent Bit Values.yaml
+exports/*.mp4
+*.mp4
